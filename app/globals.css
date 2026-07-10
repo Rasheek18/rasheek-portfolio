@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #060608;
+  --foreground: #f5f7ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), sans-serif;
+  background-image:
+    radial-gradient(circle at 18% -6%, rgba(116, 126, 255, 0.2), transparent 35%),
+    radial-gradient(circle at 90% 10%, rgba(68, 185, 255, 0.14), transparent 28%),
+    linear-gradient(#07080d, #050507 65%);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
